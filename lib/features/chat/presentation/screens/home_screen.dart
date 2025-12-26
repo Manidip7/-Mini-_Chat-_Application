@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../providers/tab_provider.dart';
+import '../providers/state/tab_provider.dart';
 import '../widgets/users_list.dart';
 import '../widgets/chat_history_list.dart';
 import 'add_user_dialog.dart';

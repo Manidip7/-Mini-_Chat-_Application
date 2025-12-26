@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/models/message_model.dart';
 import '../../data/models/user_model.dart';
-import '../providers/chat_provider.dart';
+import '../providers/state/chat_provider.dart';
 
 class ChatScreen extends ConsumerStatefulWidget {
   final UserModel user;

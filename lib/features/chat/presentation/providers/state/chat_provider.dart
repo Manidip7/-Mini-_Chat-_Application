@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
-import '../../data/models/message_model.dart';
-import '../../data/repositories/chat_repository.dart';
+import '../../../data/models/message_model.dart';
+import '../../../data/repositories/chat_repository.dart';
 import 'chat_history_provider.dart';
-import 'chat_repository_provider.dart';
+import '../di/chat_repository_provider.dart';
 
 final chatProvider = StateNotifierProvider.family<ChatNotifier, List<MessageModel>, String>(
       (ref, userName) {

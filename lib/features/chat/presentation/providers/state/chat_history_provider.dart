@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 
-import '../../data/models/chat_history_model.dart';
+import '../../../data/models/chat_history_model.dart';
 
 
 final chatHistoryProvider = StateNotifierProvider<ChatHistoryNotifier, List<ChatHistoryModel>>(

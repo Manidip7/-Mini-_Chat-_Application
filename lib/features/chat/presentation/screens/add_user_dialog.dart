@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../data/models/user_model.dart';
-import '../providers/users_provider.dart';
+import '../providers/state/users_provider.dart';
 
 class AddUserDialog extends ConsumerWidget {
   const AddUserDialog({super.key});

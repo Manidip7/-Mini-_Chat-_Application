@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../../core/api/api_service.dart';
-import '../../data/repositories/chat_repository.dart';
+import '../../../../../core/api/api_service.dart';
+import '../../../data/repositories/chat_repository.dart';
 
 
 final apiServiceProvider = Provider<ApiService>((ref) {

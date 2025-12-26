@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 
-import '../../data/models/user_model.dart';
+import '../../../data/models/user_model.dart';
 
 final usersProvider = StateNotifierProvider<UsersNotifier, List<UserModel>>((ref) {
   return UsersNotifier();

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/models/user_model.dart';
-import '../providers/chat_history_provider.dart';
-import '../providers/users_provider.dart';
+import '../providers/state/chat_history_provider.dart';
+import '../providers/state/users_provider.dart';
 import '../screens/chat_screen.dart';
 
 class ChatHistoryList extends ConsumerWidget {

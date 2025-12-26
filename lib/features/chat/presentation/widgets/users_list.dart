@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../providers/users_provider.dart';
+import '../providers/state/users_provider.dart';
 import '../screens/chat_screen.dart';
 
 class UsersList extends ConsumerWidget {
